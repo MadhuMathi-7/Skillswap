@@ -11,9 +11,9 @@ import BrowseOffers from './pages/BrowseOffers';
 import OfferDetail from './pages/OfferDetail';
 import MyOffers from './pages/MyOffers';
 import Requests from './pages/Requests';
+import History from './pages/History';
 
 // Placeholders for remaining pages (will be implemented in next slices)
-const History = () => <div className="page-header"><h2>Ledger History (Coming in slice D)</h2></div>;
 const Dashboard = () => <div className="page-header"><h2>Dashboard (Coming in slice E)</h2></div>;
 
 export default function App() {

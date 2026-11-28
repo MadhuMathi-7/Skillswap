@@ -3,6 +3,7 @@ import cors from 'cors';
 import authRoutes from './routes/auth.js';
 import offerRoutes from './routes/offers.js';
 import requestRoutes from './routes/requests.js';
+import meRoutes from './routes/me.js';
 import { errorHandler } from './middleware/errorHandler.js';
 import { notFound } from './middleware/notFound.js';
 
@@ -19,6 +20,7 @@ app.use(express.json());
 app.use('/api/auth', authRoutes);
 app.use('/api/offers', offerRoutes);
 app.use('/api/requests', requestRoutes);
+app.use('/api/me', meRoutes);
 
 // Health check
 app.get('/api/health', (req, res) => {
