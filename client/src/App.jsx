@@ -10,9 +10,9 @@ import Register from './pages/Register';
 import BrowseOffers from './pages/BrowseOffers';
 import OfferDetail from './pages/OfferDetail';
 import MyOffers from './pages/MyOffers';
+import Requests from './pages/Requests';
 
 // Placeholders for remaining pages (will be implemented in next slices)
-const Requests = () => <div className="page-header"><h2>Requests (Coming in slice C)</h2></div>;
 const History = () => <div className="page-header"><h2>Ledger History (Coming in slice D)</h2></div>;
 const Dashboard = () => <div className="page-header"><h2>Dashboard (Coming in slice E)</h2></div>;
 
