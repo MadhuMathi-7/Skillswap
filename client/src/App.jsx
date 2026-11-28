@@ -12,9 +12,7 @@ import OfferDetail from './pages/OfferDetail';
 import MyOffers from './pages/MyOffers';
 import Requests from './pages/Requests';
 import History from './pages/History';
-
-// Placeholders for remaining pages (will be implemented in next slices)
-const Dashboard = () => <div className="page-header"><h2>Dashboard (Coming in slice E)</h2></div>;
+import Dashboard from './pages/Dashboard';
 
 export default function App() {
   return (
