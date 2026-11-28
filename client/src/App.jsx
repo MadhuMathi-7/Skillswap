@@ -7,11 +7,11 @@ import ProtectedRoute from './components/ProtectedRoute';
 import Landing from './pages/Landing';
 import Login from './pages/Login';
 import Register from './pages/Register';
+import BrowseOffers from './pages/BrowseOffers';
+import OfferDetail from './pages/OfferDetail';
+import MyOffers from './pages/MyOffers';
 
 // Placeholders for remaining pages (will be implemented in next slices)
-const BrowseOffers = () => <div className="page-header"><h2>Browse Offers (Coming in slice B)</h2></div>;
-const OfferDetail = () => <div className="page-header"><h2>Offer Details (Coming in slice B)</h2></div>;
-const MyOffers = () => <div className="page-header"><h2>My Offers (Coming in slice B)</h2></div>;
 const Requests = () => <div className="page-header"><h2>Requests (Coming in slice C)</h2></div>;
 const History = () => <div className="page-header"><h2>Ledger History (Coming in slice D)</h2></div>;
 const Dashboard = () => <div className="page-header"><h2>Dashboard (Coming in slice E)</h2></div>;
